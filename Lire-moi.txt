@@ -1,0 +1,38 @@
+THERMO 1.2.0  |  Windows 10 et 11 x64  |  .NET Framework 4.7.2 ou ultérieur
+
+Courbes sur 60 secondes, échelle de 0 à 100 %. Le point à droite indique la dernière mesure. Pour les disques, le pourcentage indique le temps actif. Un tiret indique une valeur indisponible.
+Le bouton ••• ouvre le menu. Le bouton × ferme Thermo.
+Extraire tout le dossier et ouvrir Thermo.exe. Conserver les DLL à côté.
+L’exécutable est non signé. Windows peut afficher un avertissement.
+
+Au premier lancement, le panneau se place en haut à droite du premier
+écran secondaire disponible. Déplacer avec le bouton gauche, ou choisir
+un écran par clic droit. Le même menu permet de masquer les disques et
+de quitter. La position est enregistrée à la fermeture dans
+%LOCALAPPDATA%\Thermo-position.txt.
+
+Survoler une ligne pour connaître le modèle et la sonde retenue.
+Priorité au CPU Package et au GPU Core. À priorité égale, Thermo affiche
+la mesure la plus élevée. Les disques sans mesure sont masqués.
+Un tiret indique une mesure absente. Si nécessaire, fermer Thermo et
+essayer le clic droit sur Thermo.exe puis Exécuter en tant qu’administrateur.
+Certains matériels et pilotes ne fournissent aucune valeur. Si Windows
+bloque un pilote, conserver les protections de sécurité activées.
+
+Code source inclus dans Thermo.cs. Bibliothèque LibreHardwareMonitorLib
+et dépendances issues de la distribution officielle v0.9.6, sans modification.
+Licence MPL 2.0 de la bibliothèque dans LICENSE.txt. Sources et licences
+des composants tiers sur https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/v0.9.6
+
+Ryzen sans température ? Clic droit > Diagnostic CPU.
+La détection de PawnIO vérifie son inscription dans Windows, pas son fonctionnement.
+Si nécessaire, installer la version standard signée depuis https://pawnio.eu/
+puis relancer Thermo. Les valeurs CPU hors de 0,5 à 125 °C sont ignorées.
+
+Survolez une température pour afficher les repères du dégradé.
+                 Bleu    Vert   Orange   Rouge
+Ryzen 7 5700X    ≤ 40     60      75     ≥ 85 °C
+RTX 5070         ≤ 40     60      73     ≥ 80 °C
+WD Black SN770   ≤ 35     50      65     ≥ 75 °C
+Ces repères visuels sont appliqués par catégorie, y compris aux autres disques.
+Ils ne modifient aucune limite matérielle.
